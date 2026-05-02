@@ -1,0 +1,20 @@
+{
+  "name": "S.C.O.S System",
+  "short_name": "S.C.O.S",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#010205",
+  "theme_color": "#00d2ff",
+  "icons": [
+    {
+      "src": "logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
